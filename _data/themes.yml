@@ -37,16 +37,6 @@
     - image: /assets/themes/theme-blueprint-dark.jpg
 
 
-- name: Candy Shop
-  styles:
-    - image: /assets/themes/theme-candyshop.jpg
-    - image: /assets/themes/theme-candyshop-cuppycake.jpg
-
-
-- name: Neon
-  styles:
-    - image: /assets/themes/theme-neon.jpg
-
 - name: Tron
   styles:
     - image: /assets/themes/theme-tron.jpg
@@ -55,3 +45,23 @@
     - image: /assets/themes/theme-tron-neutral.jpg
     - image: /assets/themes/theme-tron-sark.jpg
     - image: /assets/themes/theme-tron-virus.jpg
+
+
+- name: Physical
+  styles:
+    - image: /assets/themes/theme-physical-modelm.jpg
+    - image: /assets/themes/theme-physical-modelb.jpg
+    - image: /assets/themes/theme-physical-c64.jpg
+    - image: /assets/themes/theme-physical-zx48.jpg
+    - image: /assets/themes/theme-physical-cpc464.jpg
+    - image: /assets/themes/theme-physical-a500.jpg
+    - image: /assets/themes/theme-physical-valentine.jpg
+    - image: /assets/themes/theme-physical-lettera32.jpg
+    - image: /assets/themes/theme-physical-hermes3000.jpg
+
+
+- name: Playful
+  styles:
+    - image: /assets/themes/theme-playful-candyshop.jpg
+    - image: /assets/themes/theme-playful-cuppycake.jpg
+    - image: /assets/themes/theme-playful-neonnights.jpg

@@ -42,7 +42,7 @@ KeyboardKit Pro unlocks a theme engine that makes easy to define and style keybo
 <div class="grid col3">
     <div><img alt="Standard Green Theme" src="{{site.assets}}/themes/theme-standard-green.jpg" /></div>
     <div><img alt="Swifty Blue Theme" src="{{site.assets}}/themes/theme-swifty-blue.jpg" /></div>
-    <div><img alt="Cotton Candy Theme" src="{{site.assets}}/themes/theme-candyshop.jpg" /></div>
+    <div><img alt="Cotton Candy Theme" src="{{site.assets}}/themes/theme-playful-candyshop.jpg" /></div>
 </div>
 
 See [themes](/features/themes) for more information about the KeyboardKit Pro theme engine and its various themes.
