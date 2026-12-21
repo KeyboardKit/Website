@@ -8,7 +8,7 @@ image: /assets/blog/26/1221/image-2.jpg
 image-show: 0
 ---
 
-KeyboardKit 11.4 will add more accessibility settings, and will also make the keyboard theme model adjust itself to high contrast mode.¨
+KeyboardKit 11.4 will add more accessibility settings, and will also make the keyboard theme model adjust itself to high contrast mode.
 
 ## New Settings
 
