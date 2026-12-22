@@ -10,6 +10,16 @@ section.hero {
     }
   }
 
+  // Extra space between the icon and the title, on top of the hero gap. This
+  // is added to the glow wrapper, to keep the glow centered on the icon.
+  .icon-glow {
+    margin-bottom: 1.5rem;
+
+    @media (max-width: 700px) {
+      margin-bottom: 1rem;
+    }
+  }
+
   h1 {
     @media (min-width: 701px) {
       font-size: clamp(2.9rem, 7vw, 4.5rem);
@@ -22,8 +32,8 @@ section.hero {
 // A pulsating glow that radiates from behind the hero icon. The color angles
 // match the icon, so that each color seems to shine out from its own edge.
 //
-// The layers use a negative z-index to end up behind the text and tag that
-// they spill over, so the wrapper must not create its own stacking context.
+// The layers use a negative z-index to end up behind the text that they
+// spill over, so the wrapper must not create its own stacking context.
 //
 // A gradient with just a few stops changes slope abruptly at each stop, which
 // the eye picks up as lines. This generates a smooth bell curve instead, which
@@ -53,8 +63,48 @@ section.hero {
     radial-gradient(34% 28% at 36% 68%, #{icon-glow-falloff(0.45)}),
     radial-gradient(26% 34% at 30% 38%, #{icon-glow-falloff(0.45)});
 
+  --glow-colors: conic-gradient(
+    #35c9e8,
+    #2fc95a 40deg,
+    #8fd32a 65deg,
+    #ffc400 90deg,
+    #ff8a10 120deg,
+    #ff4a3d 150deg,
+    #d94fd0 185deg,
+    #8a55f5 220deg,
+    #4a6cff 260deg,
+    #3d9bff 300deg,
+    #35c9e8
+  );
+
   position: relative;
   display: grid;
+
+  // Varies between yellow and amber, so that the twirl is still visible.
+  &.yellow {
+    --glow-colors: conic-gradient(
+      #ffd83d,
+      #ffc400 70deg,
+      #ffa51f 130deg,
+      #ffc400 190deg,
+      #ffe04a 250deg,
+      #ffcf1f 310deg,
+      #ffd83d
+    );
+
+    // Yellow is faint on the gold background, so it needs a stronger glow.
+    &::before {
+      --glow-opacity-from: 0.4;
+      --glow-opacity-to: 0.8;
+      opacity: 0.6;
+    }
+
+    &::after {
+      --glow-opacity-from: 0.65;
+      --glow-opacity-to: 1;
+      opacity: 0.85;
+    }
+  }
 
   &::before,
   &::after {
@@ -63,19 +113,7 @@ section.hero {
     z-index: -1;
     pointer-events: none;
     border-radius: 50%;
-    background: conic-gradient(
-      #35c9e8,
-      #2fc95a 40deg,
-      #8fd32a 65deg,
-      #ffc400 90deg,
-      #ff8a10 120deg,
-      #ff4a3d 150deg,
-      #d94fd0 185deg,
-      #8a55f5 220deg,
-      #4a6cff 260deg,
-      #3d9bff 300deg,
-      #35c9e8
-    );
+    background: var(--glow-colors);
     -webkit-mask-image: var(--glow-shape);
     mask-image: var(--glow-shape);
   }
